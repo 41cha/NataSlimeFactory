@@ -2,7 +2,7 @@ services:
   - type: web
     name: slime-factory-bot
     runtime: node
-    plan: starter
+    plan: free
     region: frankfurt
     healthCheckPath: /health
     buildCommand: npm ci --include=dev && npm --prefix admin ci --include=dev && npm run build
